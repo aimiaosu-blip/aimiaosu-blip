@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title">
+<title id="title">AI Revenue Intelligence Platform — Synthetic-data portfolio prototype</title>
+<rect width="1200" height="675" fill="#F5F3EC"/>
+<rect width="9" height="675" fill="#39776C"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="58" y="66" font-size="22" font-weight="700" fill="#39776C">REVENUE OPERATIONS</text>
+<g font-size="62" font-weight="700" fill="#1C3046">
+  <text x="55" y="211">AI Revenue</text>
+  <text x="55" y="288">Intelligence Platform</text>
+</g>
+<text x="58" y="385" font-family="Georgia, serif" font-size="31" font-style="italic" fill="#39776C">Which customers need attention?</text>
+<text x="58" y="438" font-size="22" fill="#1C3046">Sales conversion, retention and marketing attribution</text>
+<g stroke="#39776C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M796 397H1116M796 327H1116M796 257H1116M796 187H1116" stroke="#CCD9D3" stroke-width="3"/>
+  <path d="M796 368L852 323L907 336L967 262L1010 244V397H796Z" fill="#D7E7DD" stroke="none"/>
+  <path d="M796 368L852 323L907 336L967 262L1010 244"/>
+  <path d="M1010 244L1064 216L1116 175" stroke-dasharray="10 12"/>
+  <g fill="#F5F3EC"><circle cx="796" cy="368" r="8"/><circle cx="852" cy="323" r="8"/><circle cx="907" cy="336" r="8"/><circle cx="967" cy="262" r="8"/><circle cx="1010" cy="244" r="8"/><circle cx="1116" cy="175" r="8"/></g>
+</g>
+<path d="M58 526H1142" stroke="#C7CEC5"/>
+<text x="58" y="577" font-size="18" fill="#39776C">SYNTHETIC DATA / PORTFOLIO PROTOTYPE</text>
+<text x="58" y="624" font-size="21" fill="#1C3046">Amelie (Aimiao) Su</text>
+<text x="942" y="622" font-size="19" fill="#1C3046">VIEW PROJECT</text>
+<path d="M1103 609H1116V622M1116 609L1102 623" stroke="#1C3046" stroke-width="2" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title">
+<title id="title">Industrial B2B GTM Intelligence — Synthetic-data portfolio prototype</title>
+<rect width="1200" height="675" fill="#14263E"/>
+<rect width="9" height="675" fill="#B8E2D0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="58" y="66" font-size="22" font-weight="700" fill="#B8E2D0">INDUSTRIAL SALES</text>
+<g font-size="62" font-weight="700" fill="#F5F3EC">
+  <text x="55" y="211">Industrial B2B</text>
+  <text x="55" y="288">GTM Intelligence</text>
+</g>
+<text x="58" y="385" font-family="Georgia, serif" font-size="31" font-style="italic" fill="#B8E2D0">When does a pilot pay off?</text>
+<text x="58" y="438" font-size="22" fill="#F5F3EC">Buyer roles, production losses and payback</text>
+<g stroke="#B8E2D0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M815 400V174H860V283L940 226V283L1020 226V283L1100 226V400Z" fill="#203751"/>
+  <path d="M815 199H860M848 325H883M921 325H956M994 325H1029M848 359H883M921 359H956M994 359H1029"/>
+  <path d="M790 400H1125" stroke-width="3"/>
+</g>
+<path d="M58 526H1142" stroke="#46586C"/>
+<text x="58" y="577" font-size="18" fill="#B8E2D0">SYNTHETIC DATA / PORTFOLIO PROTOTYPE</text>
+<text x="58" y="624" font-size="21" fill="#F5F3EC">Amelie (Aimiao) Su</text>
+<text x="942" y="622" font-size="19" fill="#F5F3EC">VIEW PROJECT</text>
+<path d="M1103 609H1116V622M1116 609L1102 623" stroke="#F5F3EC" stroke-width="2" fill="none"/>
+</g>
+</svg>

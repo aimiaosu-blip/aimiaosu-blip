@@ -21,6 +21,34 @@ These are independent portfolio projects using **synthetic data**. Results illus
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/aimiaosu-blip/autonomous-gtm-engine"><img src="assets/gtm-engine.svg" width="100%" alt="Autonomous GTM Engine — synthetic-data portfolio prototype" /></a>
+<h3>Autonomous GTM Engine</h3>
+<p>Follow eight accounts from research to outreach. Review why three are blocked, edit a draft and approve it before syncing to a simulated CRM.</p>
+<p><sub>JavaScript · TF-IDF · Cosine similarity · Human review</sub></p>
+<p><a href="https://github.com/aimiaosu-blip/autonomous-gtm-engine">View project →</a> · <a href="https://github.com/aimiaosu-blip/autonomous-gtm-engine/blob/main/preview.png">View screenshot</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/aimiaosu-blip/ai-revenue-intelligence-platform"><img src="assets/revenue-intelligence.svg" width="100%" alt="AI Revenue Intelligence Platform — synthetic-data portfolio prototype" /></a>
+<h3>AI Revenue Intelligence Platform</h3>
+<p>Trace sales funnel losses, forecast recurring revenue and rank accounts by churn risk. Switch attribution models to see which channels get credit.</p>
+<p><sub>JavaScript · Linear and logistic regression · SVG</sub></p>
+<p><a href="https://github.com/aimiaosu-blip/ai-revenue-intelligence-platform">View project →</a> · <a href="https://github.com/aimiaosu-blip/ai-revenue-intelligence-platform/blob/main/preview.png">View screenshot</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/aimiaosu-blip/industrial-b2b-gtm-intelligence"><img src="assets/industrial-gtm.svg" width="100%" alt="Industrial B2B GTM Intelligence — synthetic-data portfolio prototype" /></a>
+<h3>Industrial B2B GTM Intelligence</h3>
+<p>Compare 12 European manufacturers, identify buying roles and test how the number of pilot plants changes the return on downtime monitoring.</p>
+<p><sub>JavaScript · Account scoring · ROI modeling</sub></p>
+<p><a href="https://github.com/aimiaosu-blip/industrial-b2b-gtm-intelligence">View project →</a> · <a href="https://github.com/aimiaosu-blip/industrial-b2b-gtm-intelligence/blob/main/preview.png">View screenshot</a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/aimiaosu-blip/ai-marketing-transformation-"><img src="assets/marketing.svg" width="100%" alt="AI Marketing Governance — synthetic-data portfolio prototype" /></a>
 <h3>AI Marketing Governance</h3>

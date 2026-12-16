@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="328" viewBox="0 0 1200 328" role="img" aria-labelledby="title">
+<title id="title">Autonomous GTM Engine — Synthetic-data portfolio prototype</title>
+<rect width="1200" height="328" fill="#14263E"/>
+<rect width="9" height="328" fill="#B8E2D0"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g fill="#B8E2D0" font-size="19" font-weight="700" letter-spacing="2">
+  <text x="52" y="57">FEATURED / GTM ENGINEERING</text>
+</g>
+<text x="50" y="135" font-weight="700" font-size="49" letter-spacing="-1" fill="#F5F3EC">Autonomous GTM Engine</text>
+<text x="52" y="197" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#B8E2D0">Which accounts merit a follow-up?</text>
+<path d="M52 236H626" stroke="#455A72" stroke-width="1.5"/>
+<text x="52" y="278" font-size="19" fill="#F5F3EC">Account research  ·  ICP scoring  ·  Human approval</text>
+<g fill="none" stroke-linecap="round">
+  <path d="M818 164H848Q861 164 861 151V99Q861 86 874 86H910" stroke="#B8E2D0" stroke-width="3"/>
+  <path d="M818 164H848Q861 164 861 177V229Q861 242 874 242H910" stroke="#74899F" stroke-width="3"/>
+  <circle cx="755" cy="164" r="63" fill="#203751" stroke="#637D91" stroke-width="2"/>
+  <rect x="910" y="41" width="231" height="90" rx="16" fill="#B8E2D0"/>
+  <rect x="910" y="197" width="231" height="90" rx="16" stroke="#74899F" stroke-width="2"/>
+</g>
+<g text-anchor="middle" fill="#F5F3EC">
+  <text x="755" y="165" font-weight="700" font-size="42">8</text>
+  <text x="755" y="192" font-size="18">accounts</text>
+</g>
+<g font-weight="700" font-size="35">
+  <text x="940" y="98" fill="#14263E">5</text>
+  <text x="940" y="254" fill="#F5F3EC">3</text>
+</g>
+<text x="984" y="94" font-size="23" fill="#14263E">for review</text>
+<text x="984" y="250" font-size="23" fill="#F5F3EC">blocked</text>
+</g>
+</svg>
